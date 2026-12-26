@@ -2,7 +2,7 @@
 
 [![Checks](https://github.com/o1-ship-it/research-toolkit/actions/workflows/check.yml/badge.svg)](https://github.com/o1-ship-it/research-toolkit/actions/workflows/check.yml) [![Release](https://img.shields.io/github/v/release/o1-ship-it/research-toolkit?color=2563eb)](https://github.com/o1-ship-it/research-toolkit/releases/latest) [![License](https://img.shields.io/badge/license-MIT-16825d)](LICENSE)
 
-[English](README.en.md) · [All six skills](https://github.com/o1-ship-it/skills) · [Design](docs/design.md)
+[English](README.en.md) · [技能合集](https://github.com/o1-ship-it/skills) · [Design](docs/design.md)
 
 **如果所有预期实验都成功，这项贡献值得发表吗？** 在立项时问清楚，做实验时确定怎样推翻假设，写论文时只报告已有证据，审稿时判断哪些问题会改变结论。
 

@@ -2,7 +2,7 @@
 
 [![Checks](https://github.com/o1-ship-it/research-toolkit/actions/workflows/check.yml/badge.svg)](https://github.com/o1-ship-it/research-toolkit/actions/workflows/check.yml) [![Release](https://img.shields.io/github/v/release/o1-ship-it/research-toolkit?color=2563eb)](https://github.com/o1-ship-it/research-toolkit/releases/latest) [![License](https://img.shields.io/badge/license-MIT-16825d)](LICENSE)
 
-[中文](README.md) · [All six skills](https://github.com/o1-ship-it/skills) · [Design](docs/design.md)
+[中文](README.md) · [Skills collection](https://github.com/o1-ship-it/skills) · [Design](docs/design.md)
 
 **If every experiment succeeds, is the contribution worth publishing?** Test the idea before committing resources. Design a fair comparison, write from evidence and decide which review concerns could change the conclusion.
 
