@@ -1,5 +1,9 @@
 # Research Toolkit
 
+> [!IMPORTANT]
+> **This project has moved to [o1-ship-it/skills](https://github.com/o1-ship-it/skills).** This repository is archived for reference. The instructions below describe the legacy version.
+> [Current documentation](https://github.com/o1-ship-it/skills/blob/main/docs/research.en.md) · [Latest release](https://github.com/o1-ship-it/skills/releases/latest)
+
 [![Checks](https://github.com/o1-ship-it/research-toolkit/actions/workflows/check.yml/badge.svg)](https://github.com/o1-ship-it/research-toolkit/actions/workflows/check.yml) [![Release](https://img.shields.io/github/v/release/o1-ship-it/research-toolkit?color=2563eb)](https://github.com/o1-ship-it/research-toolkit/releases/latest) [![License](https://img.shields.io/badge/license-MIT-16825d)](LICENSE)
 
 [中文](README.md) · [Skills collection](https://github.com/o1-ship-it/skills) · [Design](docs/design.md)
