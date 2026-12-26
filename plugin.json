@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "research-toolkit",
+  "version": "0.1.0",
+  "description": "Research planning, experimental design, paper drafting and peer review for focused Chinese and English requests."
+}
